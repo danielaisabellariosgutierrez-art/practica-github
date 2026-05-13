@@ -12,3 +12,6 @@ Universidad: UNAN-León
 
 ## Objetivo
 Aprender a utilizar GitHub.
+
+## Autor
+Daniela Isabel Larios Gutiérrez
